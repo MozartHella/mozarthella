@@ -23,6 +23,7 @@
   <img alt="Monitoring" src="https://img.shields.io/badge/Monitoring-E6522C?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDEyaDRsMy04IDYgMTYgMy04aDQiLz48L3N2Zz4K">
   <img alt="Homelab" src="https://img.shields.io/badge/Homelab-2E7D32?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyAxMSAxMiAzbDkgOHYxMEgzeiIvPjxyZWN0IHg9IjgiIHk9IjEyIiB3aWR0aD0iOCIgaGVpZ2h0PSIzIi8+PHJlY3QgeD0iOCIgeT0iMTYiIHdpZHRoPSI4IiBoZWlnaHQ9IjMiLz48L3N2Zz4K">
 </p>
+<br>
 <p align="center">
 🦆
 </p>
